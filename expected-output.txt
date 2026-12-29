@@ -1,0 +1,28 @@
+$ ./local_search 3 1 enum
+m=3 T=1: SATISFIABLE, 110 solutions (219 nodes)
+$ ./local_search 4 0 enum
+m=4 T=0: SATISFIABLE, 8912 solutions (18147 nodes)
+$ ./local_search 4 1 enum
+m=4 T=1: SATISFIABLE, 6752 solutions (13785 nodes)
+$ ./local_search 4 1
+m=4 T=1: SATISFIABLE (20 nodes)
+$ ./local_search 5 1
+m=5 T=1: NO SOLUTION (2656 nodes)
+$ ./local_search 5 0 enum
+m=5 T=0: SATISFIABLE, 512 solutions (5992 nodes)
+$ python3 local_model.py 4 1
+m=4 T=1: OPTIMAL
+$ python3 local_model.py 5 0
+m=5 T=0: OPTIMAL
+$ python3 local_model.py 5 1
+m=5 T=1: INFEASIBLE
+$ python3 full_model.py 4
+s=4: OPTIMAL
+$ python3 full_model.py 5
+s=5: INFEASIBLE
+$ python3 full_model.py 6
+s=6: INFEASIBLE
+$ python3 full_model.py 7
+s=7: INFEASIBLE
+$ python3 full_model.py 8
+s=8: INFEASIBLE
